@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<signos>
+
+<signo>
+<nome>Áries</nome>
+<inicio>03-21</inicio>
+<fim>04-19</fim>
+<imagem>img/ARMADURA_DE_ARIES_-_ANIME.webp</imagem>
+<descricao>Áries é conhecido por sua energia, coragem e liderança.</descricao>
+</signo>
+
+<signo>
+<nome>Touro</nome>
+<inicio>04-20</inicio>
+<fim>05-20</fim>
+<imagem>img/ARMADURA_DE_TOURO_-_ANIME.webp</imagem>
+<descricao>Touro é persistente, prático e valoriza estabilidade.</descricao>
+</signo>
+
+<signo>
+<nome>Gêmeos</nome>
+<inicio>05-21</inicio>
+<fim>06-20</fim>
+<imagem>img/ARMADURA_DE_GEMEOS_-_ANIME.webp</imagem>
+<descricao>Gêmeos é comunicativo, curioso e versátil.</descricao>
+</signo>
+
+<signo>
+<nome>Câncer</nome>
+<inicio>06-21</inicio>
+<fim>07-22</fim>
+<imagem>img/ARMADURA_DE_CANCER_-_ANIME.webp</imagem>
+<descricao>Câncer é sensível, protetor e ligado à família.</descricao>
+</signo>
+
+<signo>
+<nome>Leão</nome>
+<inicio>07-23</inicio>
+<fim>08-22</fim>
+<imagem>img/ARMADURA_DE_LEAO_-_ANIME.webp</imagem>
+<descricao>Leão é criativo, confiante e gosta de destaque.</descricao>
+</signo>
+
+<signo>
+<nome>Virgem</nome>
+<inicio>08-23</inicio>
+<fim>09-22</fim>
+<imagem>img/ARMADURA_DE_VIRGEM_-_ANIME.webp</imagem>
+<descricao>Virgem é organizado, analítico e detalhista.</descricao></signo>
+
+<signo>
+<nome>Libra</nome>
+<inicio>09-23</inicio>
+<fim>10-22</fim>
+<imagem>img/ARMADURA_DE_LIBRA_-_ANIME.webp</imagem>
+<descricao>Libra valoriza equilíbrio, justiça e harmonia.</descricao>
+</signo>
+
+<signo>
+<nome>Escorpião</nome>
+<inicio>10-23</inicio>
+<fim>11-21</fim>
+<imagem>img/ARMADURA_DE_ESCORPIAO_-_ANIME.webp</imagem>
+<descricao>Escorpião é intenso, determinado e misterioso.</descricao>
+</signo>
+
+<signo>
+<nome>Sagitário</nome>
+<inicio>11-22</inicio>
+<fim>12-21</fim>
+<imagem>img/ARMADURA_DE_SAGITARIO_-_ANIME.webp</imagem>
+<descricao>Sagitário é aventureiro, otimista e filosófico.</descricao>
+</signo>
+
+<signo>
+<nome>Capricórnio</nome>
+<inicio>12-22</inicio>
+<fim>01-19</fim>
+<imagem>img/ARMADURA_DE_CAPRICORNIO_-_ANIME.webp</imagem>
+<descricao>Capricórnio é disciplinado, responsável e ambicioso.</descricao>
+</signo>
+
+<signo>
+<nome>Aquário</nome>
+<inicio>01-20</inicio>
+<fim>02-18</fim>
+<imagem>img/ARMADURA_DE_AQUARIO_-_ANIME.webp</imagem>
+<descricao>Aquário é inovador, independente e humanitário.</descricao>
+</signo>
+
+<signo>
+<nome>Peixes</nome>
+<inicio>02-19</inicio>
+<fim>03-20</fim>
+<imagem>img/ARMADURA_DE_PEIXES_-_ANIME.webp</imagem>
+<descricao>Peixes é sensível, intuitivo e sonhador.</descricao>
+</signo>
+</signos>
